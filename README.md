@@ -6,6 +6,7 @@
 ## Autores
 
 | Nombre Completo | Código |
+| :--- | :---: |
 | **Benjamín Lopera Ochoa** | `2515144-2724` |
 | **Juan Pablo Lozano** | `2521505` |
 | **Sebastian Martinez Cabrera** | `2519817` |
